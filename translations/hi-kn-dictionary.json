@@ -1934,7 +1934,17 @@
 "A child may have a fracture. Which is correct?": "बच्चे की हड्डी टूटी हो सकती है। सही क्या है?",
 "Try to realign the bone": "हड्डी को सीधा करने की कोशिश करें",
 "Immobilize the injured area and do not realign the bone": "चोट वाले हिस्से को स्थिर रखें और हड्डी सीधी न करें",
-"Ask them to walk it off": "उसे चलकर ठीक होने को कहें"
+"Ask them to walk it off": "उसे चलकर ठीक होने को कहें",
+"Understanding and following instructions (White)": "निर्देश समझना और मानना (understanding and following instructions) (सफ़ेद)",
+"Interacting with others (1 to 4) (Red)": "दूसरों से मेल-जोल (interacting with others) (1 से 4) (लाल)",
+"Taking initiative (1 to 4) (Yellow)": "खुद आगे बढ़कर काम करना (taking initiative) (1 से 4) (पीला)",
+"Managing conflict (1 to 4) (Red)": "झगड़े सँभालना (managing conflict) (1 से 4) (लाल)",
+"Overcoming difficulties and solving problems (Blue)": "मुश्किलों से पार पाना और समस्या सुलझाना (overcoming difficulties and solving problems) (नीला)",
+"About Sportz Village Foundation": "Sportz Village Foundation के बारे में",
+"Sportz Village Foundation is the part of Sportz Village that uses sport to drive educational and developmental outcomes in disadvantaged children, youth and communities.": "Sportz Village Foundation, Sportz Village का वह हिस्सा है जो खेल के ज़रिए पिछड़े (disadvantaged) बच्चों, युवाओं और समुदायों की पढ़ाई और विकास (educational and developmental outcomes) में बदलाव लाता है।",
+"It runs programs in public schools with government, CSR and philanthropic funds. Its work follows two pathways: Sports for Change, which builds fitness and life skills through play with MILES as its core program, and Sports for Excellence, which finds and supports talented students. As a CSR trainer, you are the face of the Foundation in the school.": "यह सरकारी, CSR और दान (philanthropic) के पैसों से सरकारी स्कूलों में प्रोग्राम चलाता है। इसका काम दो रास्तों पर चलता है: Sports for Change, जो खेल के ज़रिए फ़िटनेस और जीवन कौशल (life skills) बनाता है और जिसका मुख्य प्रोग्राम MILES है, और Sports for Excellence, जो हुनरमंद (talented) बच्चों को ढूँढकर आगे बढ़ाता है। CSR ट्रेनर के तौर पर, स्कूल में आप ही Foundation का चेहरा हैं।",
+"Activity 1: can be used for grade 6 and 7": "एक्टिविटी 1: कक्षा 6 और 7 के लिए",
+"Activity 2: can be used for grade 7 and 8": "एक्टिविटी 2: कक्षा 7 और 8 के लिए"
 },
 "kn": {
 "CSR trainer playbook": "CSR ಟ್ರೈನರ್ ಪ್ಲೇಬುಕ್",
@@ -3871,6 +3881,16 @@
 "A child may have a fracture. Which is correct?": "ಮಗುವಿಗೆ ಮೂಳೆ ಮುರಿದಿರಬಹುದು. ಯಾವುದು ಸರಿ?",
 "Try to realign the bone": "ಮೂಳೆಯನ್ನು ಸರಿಪಡಿಸಲು ಪ್ರಯತ್ನಿಸಿ",
 "Immobilize the injured area and do not realign the bone": "ಪೆಟ್ಟಾದ ಭಾಗವನ್ನು ಸ್ಥಿರಗೊಳಿಸಿ, ಮೂಳೆ ಸರಿಪಡಿಸಬೇಡಿ",
-"Ask them to walk it off": "ನಡೆದು ಸರಿಹೋಗಲು ಹೇಳಿ"
+"Ask them to walk it off": "ನಡೆದು ಸರಿಹೋಗಲು ಹೇಳಿ",
+"Understanding and following instructions (White)": "ಸೂಚನೆಗಳನ್ನು ಅರ್ಥ ಮಾಡಿಕೊಂಡು ಪಾಲಿಸುವುದು (understanding and following instructions) (ಬಿಳಿ)",
+"Interacting with others (1 to 4) (Red)": "ಇತರರೊಂದಿಗೆ ಬೆರೆಯುವುದು (interacting with others) (1 ರಿಂದ 4) (ಕೆಂಪು)",
+"Taking initiative (1 to 4) (Yellow)": "ತಾವಾಗಿಯೇ ಮುಂದೆ ಬರುವುದು (taking initiative) (1 ರಿಂದ 4) (ಹಳದಿ)",
+"Managing conflict (1 to 4) (Red)": "ಜಗಳ ನಿಭಾಯಿಸುವುದು (managing conflict) (1 ರಿಂದ 4) (ಕೆಂಪು)",
+"Overcoming difficulties and solving problems (Blue)": "ಕಷ್ಟಗಳನ್ನು ದಾಟುವುದು ಮತ್ತು ಸಮಸ್ಯೆ ಬಗೆಹರಿಸುವುದು (overcoming difficulties and solving problems) (ನೀಲಿ)",
+"About Sportz Village Foundation": "Sportz Village Foundation ಬಗ್ಗೆ",
+"Sportz Village Foundation is the part of Sportz Village that uses sport to drive educational and developmental outcomes in disadvantaged children, youth and communities.": "Sportz Village Foundation, Sportz Village ನ ಒಂದು ಭಾಗ. ಇದು ಆಟದ ಮೂಲಕ ಹಿಂದುಳಿದ (disadvantaged) ಮಕ್ಕಳು, ಯುವಕರು ಮತ್ತು ಸಮುದಾಯಗಳ ಓದು ಮತ್ತು ಬೆಳವಣಿಗೆಯಲ್ಲಿ (educational and developmental outcomes) ಬದಲಾವಣೆ ತರುತ್ತದೆ.",
+"It runs programs in public schools with government, CSR and philanthropic funds. Its work follows two pathways: Sports for Change, which builds fitness and life skills through play with MILES as its core program, and Sports for Excellence, which finds and supports talented students. As a CSR trainer, you are the face of the Foundation in the school.": "ಇದು ಸರ್ಕಾರ, CSR ಮತ್ತು ದಾನದ (philanthropic) ಹಣದಿಂದ ಸರ್ಕಾರಿ ಶಾಲೆಗಳಲ್ಲಿ ಕಾರ್ಯಕ್ರಮ ನಡೆಸುತ್ತದೆ. ಇದರ ಕೆಲಸ ಎರಡು ದಾರಿಗಳಲ್ಲಿ ಸಾಗುತ್ತದೆ: Sports for Change, ಆಟದ ಮೂಲಕ ಫಿಟ್‌ನೆಸ್ ಮತ್ತು ಜೀವನ ಕೌಶಲ (life skills) ಬೆಳೆಸುತ್ತದೆ, ಇದರ ಮುಖ್ಯ ಕಾರ್ಯಕ್ರಮ MILES; ಮತ್ತು Sports for Excellence, ಪ್ರತಿಭಾವಂತ (talented) ಮಕ್ಕಳನ್ನು ಹುಡುಕಿ ಬೆಳೆಸುತ್ತದೆ. CSR ತರಬೇತುದಾರರಾಗಿ, ಶಾಲೆಯಲ್ಲಿ ನೀವೇ Foundation ನ ಮುಖ.",
+"Activity 1: can be used for grade 6 and 7": "ಚಟುವಟಿಕೆ 1: 6 ಮತ್ತು 7ನೇ ತರಗತಿಗೆ",
+"Activity 2: can be used for grade 7 and 8": "ಚಟುವಟಿಕೆ 2: 7 ಮತ್ತು 8ನೇ ತರಗತಿಗೆ"
 }
 }
