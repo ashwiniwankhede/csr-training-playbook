@@ -1978,7 +1978,12 @@
 "Props and its usage": "सामान (props) और उसका इस्तेमाल",
 "Final CSR LO": "Final CSR LO",
 "PDF": "PDF",
-"Logbook (Day 1 agenda, 16:30)": "लॉगबुक (Day 1 एजेंडा, 16:30)"
+"Logbook (Day 1 agenda, 16:30)": "लॉगबुक (Day 1 एजेंडा, 16:30)",
+"End of Day 1": "Day 1 खत्म",
+"That's it for today.": "आज के लिए बस इतना ही।",
+"We will resume tomorrow at 9am.": "कल सुबह 9 बजे फिर शुरू करेंगे।",
+"See the Day 2 agenda": "Day 2 का एजेंडा देखें",
+"Back: Logbook": "पिछला: लॉगबुक (logbook)"
 },
 "kn": {
 "CSR trainer playbook": "CSR ಟ್ರೈನರ್ ಪ್ಲೇಬುಕ್",
@@ -3959,6 +3964,11 @@
 "Props and its usage": "ಸಲಕರಣೆಗಳು (props) ಮತ್ತು ಅವುಗಳ ಬಳಕೆ",
 "Final CSR LO": "Final CSR LO",
 "PDF": "PDF",
-"Logbook (Day 1 agenda, 16:30)": "ಲಾಗ್‌ಬುಕ್ (Day 1 ಅಜೆಂಡಾ, 16:30)"
+"Logbook (Day 1 agenda, 16:30)": "ಲಾಗ್‌ಬುಕ್ (Day 1 ಅಜೆಂಡಾ, 16:30)",
+"End of Day 1": "Day 1 ಮುಗಿಯಿತು",
+"That's it for today.": "ಇಂದಿಗೆ ಇಷ್ಟೇ.",
+"We will resume tomorrow at 9am.": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ 9 ಗಂಟೆಗೆ ಮತ್ತೆ ಶುರು ಮಾಡೋಣ.",
+"See the Day 2 agenda": "Day 2 ಅಜೆಂಡಾ ನೋಡಿ",
+"Back: Logbook": "ಹಿಂದಿನದು: ಲಾಗ್‌ಬುಕ್ (logbook)"
 }
 }
